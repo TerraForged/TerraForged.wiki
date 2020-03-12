@@ -1,6 +1,6 @@
 ### World-Gen Blocks
 
-TerraForged introduces a few new block tags under the `forge` namespace which it uses to determine what blocks should be used in base-generation (ie the terrain before biome surface builds and features have been applied).
+TerraForged introduces a few new block tags under the `forge` namespace which it uses to determine what blocks should be used in base-generation (ie the terrain before biome surface-builders and features have been applied).
 
 These block tags are:
 
