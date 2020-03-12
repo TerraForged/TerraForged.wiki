@@ -14,4 +14,4 @@ The module names should be fairly self-explanatory, but in summary:
 The project is set up to be built using the `gradle publish` command (rather than `gradle build`). The `publish` task is used so that module dependencies are not reobfuscated before dependants of those modules have been compiled.
 
 #### Run
-The `runClient`/`runServer` tasks should be executed on the `TerraForgedMod` module rather than root project.
+The `runClient`/`runServer` tasks should be executed on the `TerraForgedMod` module rather than the root project.
