@@ -11,8 +11,3 @@ These block tags are:
 - `forge:wg_erodible` - any material that may be 'eroded' when exposed (usually on mountains/steep hills)
 
 By tagging your mod-blocks accordingly it will allow TerraForged to include them during chunk generation.
-
-### World-Gen Biomes
-
-// todo
-
