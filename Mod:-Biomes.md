@@ -13,6 +13,6 @@ BiomeDictionary.addTypes(myBiome, BiomeDictionary.Type.OVERWORLD);
 
 #### Terrain
 
-Due to TerraForged's approach to generating the world's heightmap, Biomes do not contribute height/variance to the world as they do in the Vanilla (and most other 'normal') world generators. As such, modded Biomes may not look as the author intended.
+Due to TerraForged's approach to generating the world's heightmap, Biomes do not contribute height/variance as they do in the Vanilla (and most other 'normal') world generators. As such, modded Biomes may not look as the author intended.
 
 Surface builders, features, ores, structures, carvers are used as normal.
