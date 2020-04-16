@@ -10,3 +10,9 @@ BiomeDictionary Types should be added some time before server start via a line l
 ```java
 BiomeDictionary.addTypes(myBiome, BiomeDictionary.Type.OVERWORLD);
 ```
+
+#### Terrain
+
+Due to TerraForged's approach to generating the world's heightmap, Biomes do not contribute height/variance to the world as they do in the Vanilla (and most other 'normal') world generators. As such, modded Biomes may not look as the author intended.
+
+Note - surface builders, feature decorations, structures, carvers are used as normal.
