@@ -1,8 +1,11 @@
 ### Feature Injectors
 
-TerraForged's feature injection system allows datapack authors to add or modify biome features that are placed during chunk generation.
+TerraForged's feature injection system allows datapack authors to add or modify biome features that are placed during chunk generation. This system is non-destructive in that it only changes biome features for TerraForged's use - you can open a vanilla world and it will behave as if TerraForged is not installed.
 
-The outline of how this works is as follows:
+This system is used by TerraForged itself to add/modify certain features to generation.  
+Examples can be found here: [data/terraforged/features/](https://github.com/TerraForged/TerraForged/tree/master/src/main/resources/data/terraforged/features)
+
+The outline of how this system works is as follows:
 1. Test whether a biome matches this injector.
 2. Test whether any of this biome's features match this injector.
 3. Inject the custom feature configuration according to the injector type.
