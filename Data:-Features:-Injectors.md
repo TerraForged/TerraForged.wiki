@@ -43,7 +43,7 @@ This property is **optional** - if omitted then the injector will be applied to 
 #### match [conditional]
 The match property is a list of property-lists.  
 Each property-list contains a list of values that the feature must possess in order for it to be considered for injection. For example; if searching for fancy oak trees this might include `["minecraft:fancy_tree", "minecraft:oak_leaves"]`. All properties in a list must be present to match.  
-You can configure the match rule with multiple property lists. If a feature matches against any one of these property-lists then it will be injected into.  
+You can configure the match rule with multiple property lists. If a feature matches against any one of these property-lists then the injector will be applied to it. 
 This property is **conditional** - it is required in every injector type except for appenders.
 
 #### stage [conditional]
