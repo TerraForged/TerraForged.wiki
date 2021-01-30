@@ -12,7 +12,7 @@ Both Vanilla clients _and_ Forge clients (**with TerraForged installed**) will b
 2. Either delete or rename any existing world folders in your server directory
 3. Start your Forge server
 
-# Using presets on a server (1.16+)
+### Using presets on a server (1.16+)
 
 When setting up your server world you can optionally tell TerraForged to use a "preset" to change the type of world generation you'll get.
 
