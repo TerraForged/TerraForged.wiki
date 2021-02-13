@@ -23,7 +23,7 @@ public static void complete(FMLLoadCompleteEvent event) {
 public static void register(RegistryKey<DimensionSettings> dimension, Structure<?> structure, StructureSeparationSettings separationSettings) {
     WorldGenRegistries.NOISE_SETTINGS.getOptionalValue(dimension).ifPresent(dimensionSettings -> {
         DimensionStructuresSettings structuresSettings = dimensionSettings.getStructures();
-        structuresSettings.getStructures().put(structure, separationSettings); // This is a plain ol' HashMap so you can get/put/remove etc
+        structuresSettings.getStructures().put(structure, separationSettings); // This is a plain ol' HashMap :D
     });
 }
 ```
