@@ -7,8 +7,8 @@ biomes and their `StructureSeparationSettings` have been registered correctly (o
 
 The programmatic way to register `StructureSeparationSettings` is detailed below. We use the `LoadComplete` event in
 the example, but really this can be done at any point _before_ the ChunkGenerator is created (provided that you handle
-it in a thread-safe way!). If registered correctly your structure will get its own slider in TerraForged's config GUI
-letting the user change the spacing/seeding of it 👍
+it in a thread-safe way!). If registered correctly your structure will get its own set of sliders in TerraForged's 
+config GUI allowing the user change the spacing/seeding of it 👍
 
 ```java
 @SubscribeEvent
