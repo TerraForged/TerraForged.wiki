@@ -10,6 +10,8 @@ the example, but really this can be done at any point _before_ the ChunkGenerato
 it in a thread-safe way!). If registered correctly your structure will get its own set of sliders in TerraForged's 
 config GUI allowing the user change the spacing/seeding of it 👍
 
+##### Snippet
+
 ```java
 @SubscribeEvent
 public static void complete(FMLLoadCompleteEvent event) {
