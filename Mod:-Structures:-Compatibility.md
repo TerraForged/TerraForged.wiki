@@ -15,7 +15,7 @@ config GUI allowing the user change the spacing/seeding of it 👍
 ```java
 @SubscribeEvent
 public static void complete(FMLLoadCompleteEvent event) {
-    // Defer to the main thread to avoid (being the cause of) concurrent modification errors
+    // Defer to the main thread to avoid (being at fault for) concurrent modification errors
     event.enqueueWork(() -> {
         register(DimensionSettings.OVERWORLD, Structure.MINESHAFT, new StructureSeparationSettings(5, 4, 3));
         register(DimensionSettings.OVERWORLD, Structure.WOODLAND_MANSION, new StructureSeparationSettings(5, 4, 3));
