@@ -29,3 +29,9 @@ public static void register(RegistryKey<DimensionSettings> dimension, Structure<
     });
 }
 ```
+
+#### Datapacks
+
+End-users can work-around mods that haven't registered their separation settings by creating a datapack that adds the structures and their settings. A guide for that can be found here:
+
+[User:-Datapacks:-Structures](https://github.com/TerraForged/TerraForged/wiki/User:-Datapacks:-Structures)
